@@ -22,7 +22,7 @@ Read this in other language.
 
 ## 快速链接
 ### 下载程序
-<a href="https://github.com/Programmer-Null/classat-20261006/releases/release/">https://github.com/Programmer-Null/classat-20261006/releases/release/</a>
+<a href="https://github.com/Programmer-Null/classat-20261006/releases/">https://github.com/Programmer-Null/classat-20261006/releases/release/</a>
 
 ### Git clone源码
 ```bash
